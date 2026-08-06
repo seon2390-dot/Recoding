@@ -44,7 +44,7 @@ class MainWindow(QtWidgets.QMainWindow):
         self.output_dir = Path(self.config["output_dir"])
         self.camera = CameraController(self.config)
 
-        self.setWindowTitle("Recoding")
+        self.setWindowTitle("Recording")
         self.setStyleSheet("background-color: black;")
         self.showFullScreen()
 

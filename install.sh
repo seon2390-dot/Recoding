@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Raspberry Pi OS (Bookworm 기준)에 Recoding 앱을 설치하고
+# Raspberry Pi OS (Bookworm 기준)에 Recording 앱을 설치하고
 # 부팅 시 자동 실행을 위한 systemd 서비스를 등록합니다.
 set -euo pipefail
 
@@ -16,12 +16,12 @@ sudo apt install -y \
 INSTALL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CURRENT_USER="${SUDO_USER:-$USER}"
 
-mkdir -p "$HOME/Videos/recoding"
+mkdir -p "$HOME/Videos/recording"
 
-echo "==> systemd 서비스 등록 (recoding.service)"
-sudo tee /etc/systemd/system/recoding.service > /dev/null <<EOF
+echo "==> systemd 서비스 등록 (recording.service)"
+sudo tee /etc/systemd/system/recording.service > /dev/null <<EOF
 [Unit]
-Description=Recoding - Raspberry Pi Video Recorder
+Description=Recording - Raspberry Pi Video Recorder
 After=graphical.target
 
 [Service]
@@ -42,6 +42,6 @@ sudo systemctl daemon-reload
 
 echo ""
 echo "==> 설치 완료"
-echo "부팅 시 자동 실행 활성화: sudo systemctl enable recoding.service"
-echo "지금 바로 실행:          sudo systemctl start recoding.service"
+echo "부팅 시 자동 실행 활성화: sudo systemctl enable recording.service"
+echo "지금 바로 실행:          sudo systemctl start recording.service"
 echo "수동 실행:                python3 ${INSTALL_DIR}/run.py"

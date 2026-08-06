@@ -45,8 +45,8 @@ Raspberry Pi 4 + 7형 터치 디스플레이 + 적외선(NoIR) 카메라 모듈�
 3. 이 저장소를 라즈베리파이로 클론합니다.
 
    ```bash
-   git clone <이 저장소 URL> Recoding
-   cd Recoding
+   git clone <이 저장소 URL> Recording
+   cd Recording
    ```
 
 4. 설치 스크립트를 실행합니다. 필요한 패키지 설치와 자동 실행용 systemd
@@ -67,8 +67,8 @@ python3 run.py
 부팅 시 자동 실행하려면:
 
 ```bash
-sudo systemctl enable recoding.service
-sudo systemctl start recoding.service
+sudo systemctl enable recording.service
+sudo systemctl start recording.service
 ```
 
 앱은 전체화면(800x480)으로 열리며, 오른쪽 패널에 녹화/사진/목록/종료 버튼이
@@ -92,7 +92,7 @@ sudo systemctl start recoding.service
   "video_resolution": [1920, 1080],
   "preview_resolution": [800, 480],
   "bitrate": 10000000,
-  "output_dir": "~/Videos/recoding",
+  "output_dir": "~/Videos/recording",
   "flip_horizontal": false,
   "flip_vertical": false
 }
@@ -108,8 +108,8 @@ sudo systemctl start recoding.service
 
 ## 저장 위치
 
-기본적으로 영상은 `~/Videos/recoding/video_YYYYMMDD_HHMMSS.mp4`, 사진은
-`~/Videos/recoding/photo_YYYYMMDD_HHMMSS.jpg` 형식으로 저장됩니다.
+기본적으로 영상은 `~/Videos/recording/video_YYYYMMDD_HHMMSS.mp4`, 사진은
+`~/Videos/recording/photo_YYYYMMDD_HHMMSS.jpg` 형식으로 저장됩니다.
 
 ## 야간/저조도 촬영 (NoIR + 적외선)
 
@@ -134,7 +134,7 @@ NoIR 카메라는 적외선 차단 필터가 없어 낮에는 색감이 다소 �
 ## 프로젝트 구조
 
 ```
-Recoding/
+Recording/
 ├── README.md
 ├── install.sh          # 패키지 설치 + systemd 서비스 등록
 ├── requirements.txt     # apt 설치 안내 (pip 패키지 아님)

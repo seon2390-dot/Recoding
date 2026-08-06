@@ -6,7 +6,7 @@ DEFAULT_CONFIG = {
     "video_resolution": [1920, 1080],
     "preview_resolution": [800, 480],
     "bitrate": 10000000,
-    "output_dir": "~/Videos/recoding",
+    "output_dir": "~/Videos/recording",
     "flip_horizontal": False,
     "flip_vertical": False,
 }
