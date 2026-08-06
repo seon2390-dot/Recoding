@@ -1,0 +1,7 @@
+# 이 프로젝트는 libcamera / picamera2 바인딩에 의존하므로
+# pip이 아닌 apt로 설치해야 합니다. install.sh를 사용하세요.
+#
+#   sudo apt install -y python3-picamera2 python3-pyqt5 python3-opengl libcamera-apps ffmpeg
+#
+# 위 패키지들은 시스템 파이썬(python3)에 설치되며, 가상환경(venv)을 사용할 경우
+# --system-site-packages 옵션으로 생성해야 picamera2를 인식할 수 있습니다.
